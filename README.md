@@ -2,7 +2,7 @@
 
 <p align="left"> <a href="https://www.linkedin.com/in/tanu-gowda-8ba015380/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://www.tanugowda.me"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> </p>
 
-I am a **B.Tech Computer Science and Engineering student at VIT**. I am a problem-solver at heart, focused on **Full-Stack Development, Systems Engineering, and Cloud Computing**, while exploring **Applied AI and Cybersecurity**—constantly building tools to solve real-world technical problems.
+I am a **B.Tech Computer Science and Engineering student at VIT Bhopal University**. I am a problem-solver at heart, focused on **Full-Stack Development, Systems Engineering, and Cloud Computing**, while exploring **Applied AI and Cybersecurity**—constantly building tools to solve real-world technical problems.
 
 Recently, I participated in multiple hackathons, including the **ASTRA 2026 Hackathon**, the **Smart VIT Hackathon 2026**, and the **Summer of Code Fest (SOCF) 2.0 Grand Finale Hackathon**. For ASTRA 2026, I built **Urdhva**—an interactive 3D ISRO mission visualizer and lab modeling PSLV-C52/EOS-04 and LVM3-M4 missions. During Smart VIT, my team (**Nexus Six**) built **CivicPulse AI**—an intelligent civic issue reporting and resolution platform combining **FastAPI**, **React**, AI-assisted analysis, computer vision, NLP, and geospatial intelligence. At SOCF 2.0, my team (**GRAMBYTE**) built **SyncReserve AI**—a high-performance intelligent resource scheduling platform combining **C++**, **Python (FastAPI)**, graph algorithms, and AI-assisted scheduling.
 
@@ -57,13 +57,11 @@ Recently, I participated in multiple hackathons, including the **ASTRA 2026 Hack
 
 Here are some highlights of the utility tools and baseline implementations I've built:
 
+- 🛡️ **[SOC-CoPilot](https://github.com/Tanu-codeveda/SOC-CoPilot)** – An AI-assisted Security Operations Center (SOC) co-pilot integrated with **Streamlit** and **Vercel** to support automated threat analysis and security workflows.
+
 - 🤖 **[chatbot_project](https://github.com/Tanu-codeveda/chatbot_project)** - An AI-powered student assistant chatbot utilizing NLP and machine learning techniques (TF-IDF + Logistic Regression) integrated into a modern Flask-based web interface.
 
-- 📈 **[student-performance-predictor](https://github.com/Tanu-codeveda/student-performance-predictor)** - A machine learning exploration script engineered in Python to process and predict student performance matrices.
-
 - 📚 **[study-buddy](https://github.com/Tanu-codeveda/study-buddy)** - A practical, Python-based learning assistant helping students revise effectively through flashcards, quizzes, and a simple task planner—offering both CLI and GUI modes.
-
-- 🌐 **[digital-literacy-project](https://github.com/Tanu-codeveda/digital-literacy-project)** - A project focused on designing resources and frameworks to promote safe and effective digital literacy practices.
 
 ---
 
